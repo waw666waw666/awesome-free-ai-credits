@@ -7,8 +7,8 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-22272e.svg?style=flat-square" alt="License"></a>
-  <img src="https://img.shields.io/badge/Verified-2026--12--06-brightgreen.svg?style=flat-square" alt="Verified">
-  <img src="https://img.shields.io/badge/Providers-13-blue.svg?style=flat-square" alt="Providers">
+  <img src="https://img.shields.io/badge/Verified-2026--12--07-brightgreen.svg?style=flat-square" alt="Verified">
+  <img src="https://img.shields.io/badge/Providers-14-blue.svg?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Credit%20Card-Not%20Required-success.svg?style=flat-square" alt="No credit card">
 </p>
 
@@ -38,7 +38,7 @@
 
 - [总表](#总表)
 - [怎么选](#怎么选)
-- [Keenable](#keenable) · [Exa](#exa) · [Tavily](#tavily) · [Tabstack](#tabstack) · [cloro](#cloro) · [Voyage AI](#voyage-ai) · [Mixedbread](#mixedbread) · [Pinecone](#pinecone) · [SocialCrawl](#socialcrawl) · [ScraperAPI](#scraperapi) · [Crawl4AI](#crawl4ai) · [Plugsky](#plugsky) · [Scrapfly](#scrapfly)
+- [Keenable](#keenable) · [Exa](#exa) · [Tavily](#tavily) · [Tabstack](#tabstack) · [cloro](#cloro) · [SpecStream](#specstream) · [Voyage AI](#voyage-ai) · [Mixedbread](#mixedbread) · [Pinecone](#pinecone) · [SocialCrawl](#socialcrawl) · [ScraperAPI](#scraperapi) · [Crawl4AI](#crawl4ai) · [Plugsky](#plugsky) · [Scrapfly](#scrapfly)
 - [配套区：嵌入与重排（不搜网页）](#配套区嵌入与重排不搜网页)
 - [配套区二：数据抓取（不搜网页）](#配套区二数据抓取不搜网页)
 - [配套区三：语音（转写与合成）](#配套区三语音转写与合成)
@@ -56,6 +56,7 @@
 | [Tavily](#tavily) | AI 搜索 API | **每月 1,000 credits ≈ 约 1,000 次基础搜索** | 否 | 每月 |
 | [Tabstack](#tabstack) | 网页访问 API（提取/研究） | **10,000 credits ≈ 约 1,000 次正文提取** | 否 | 一次性试用 |
 | [cloro](#cloro) | 搜索 API（Google + AI 答案） | **每月 500 credits ≈ 约 166 次搜索** | 否 | 每月 |
+| [SpecStream](#specstream) | 搜索 + 网页正文提取 API | **注册 $2 ≈ 约 2,000 次快速搜索或 2,500 页提取** | 否 | 一次性 |
 
 ---
 
@@ -125,6 +126,19 @@
   2. 打开控制台 [https://dashboard.cloro.dev](https://dashboard.cloro.dev)，在 API keys 页创建 key。
   3. 调用 `POST https://api.cloro.dev/v1/monitor/google`，请求头 `Authorization: Bearer <key>`。
 - **坑**（2026-11-24 实测）：注册页有 Cloudflare 人机验证，某些网络环境点不过，换常用浏览器环境再试；同步（SYNC）请求另收 +2 credits 附加费，批量调用走异步才是 3 credits/次；每批 1 个并发任务，量小只够轻量用。
+
+---
+
+## SpecStream
+
+- **是什么**：搜索、网页正文提取和深度搜索 API，给智能体联网查资料、读网页、整理结构化结果。
+- **薅多少**：注册送 $2 credit；快速搜索 $1/1,000 次，普通搜索 $5/1,000 次，Extract 读网页 $0.80/1,000 页。$2 约够 2,000 次快速搜索、400 次普通搜索或 2,500 页提取。
+- **绑不绑卡**：不绑。
+- **怎么领**：
+  1. 在 [https://specstream.ai/pricing](https://specstream.ai/pricing) 用邮箱注册。
+  2. 进控制台，系统会自动创建 Search API key；也可以在 keys 页查看。
+  3. MCP 地址是 `https://api.specstream.ai/mcp`。
+- **坑**（2026-12-06 实测）：$2 是一次性额度，不按月刷新；我们实测余额 $1.995，已有一笔 $0.005 的 Search API 扣费。key 显示 Active、No limit、No expiry。
 
 ---
 
