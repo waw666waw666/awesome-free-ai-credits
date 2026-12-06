@@ -7,8 +7,8 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-22272e.svg?style=flat-square" alt="License"></a>
-  <img src="https://img.shields.io/badge/Verified-2026--11--28-brightgreen.svg?style=flat-square" alt="Verified">
-  <img src="https://img.shields.io/badge/Providers-11-blue.svg?style=flat-square" alt="Providers">
+  <img src="https://img.shields.io/badge/Verified-2026--12--06-brightgreen.svg?style=flat-square" alt="Verified">
+  <img src="https://img.shields.io/badge/Providers-12-blue.svg?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Credit%20Card-Not%20Required-success.svg?style=flat-square" alt="No credit card">
 </p>
 
@@ -38,7 +38,7 @@ Most AI models and agents can't browse the web: ask one about today's news, the 
 
 - [The haul at a glance](#the-haul-at-a-glance)
 - [Which one should I pick?](#which-one-should-i-pick)
-- [Keenable](#keenable) · [Exa](#exa) · [Tavily](#tavily) · [Tabstack](#tabstack) · [cloro](#cloro) · [Voyage AI](#voyage-ai) · [Mixedbread](#mixedbread) · [SocialCrawl](#socialcrawl) · [ScraperAPI](#scraperapi) · [Crawl4AI](#crawl4ai) · [Plugsky](#plugsky)
+- [Keenable](#keenable) · [Exa](#exa) · [Tavily](#tavily) · [Tabstack](#tabstack) · [cloro](#cloro) · [Voyage AI](#voyage-ai) · [Mixedbread](#mixedbread) · [Pinecone](#pinecone) · [SocialCrawl](#socialcrawl) · [ScraperAPI](#scraperapi) · [Crawl4AI](#crawl4ai) · [Plugsky](#plugsky)
 - [Add-on zone: embeddings and reranking (not web search)](#add-on-zone-embeddings-and-reranking-not-web-search)
 - [Add-on zone 2: data scraping (not web search)](#add-on-zone-2-data-scraping-not-web-search)
 - [Add-on zone 3: voice (transcription and synthesis)](#add-on-zone-3-voice-transcription-and-synthesis)
@@ -128,14 +128,15 @@ Most AI models and agents can't browse the web: ask one about today's news, the 
 
 ---
 
-## Add-on zone: embeddings and reranking (not web search)
+## Add-on zone: embeddings, reranking and vector database (not web search)
 
-The two below **do not search the web**. They live in their own zone, separate from the search list above. They are parts inside a search engine: turning text into vectors (embeddings) and reordering results (reranking). You need them for RAG and for building your own site search — and the credits are real — so they are listed here, clearly labelled as not search engines.
+The three below **do not search the web**. They live in their own zone, separate from the search list above. They are parts inside a search engine: turning text into vectors (embeddings), reordering results (reranking), and storing vectors for retrieval (vector database). You need them for RAG and for building your own site search — and the credits are real — so they are listed here, clearly labelled as not search engines.
 
 | Provider | What | Free | Card? | Renews |
 |---|---|---|---|---|
 | [Voyage AI](#voyage-ai) | Embedding + rerank API | **200M tokens per model ≈ ~1M short-text embeddings** | No | One-time per account |
 | [Mixedbread](#mixedbread) | Embedding + rerank + search over your own data | **$5 Starter credit ≈ ~1,250 semantic searches** | No | One-time |
+| [Pinecone](#pinecone) | Vector database | **2GB storage + 2M write units / 1M read units per month** | No | Monthly |
 
 ### Voyage AI
 
@@ -157,6 +158,16 @@ The two below **do not search the web**. They live in their own zone, separate f
   2. Create an API key in the platform console.
   3. Call `https://api.mixedbread.com/v1` with `Authorization: Bearer <key>`.
 - **Traps (tested 2026-11-22):** One-time $5 only — our balance showed $4.98 after the first test calls. In the vendor's own words, data collected under the free tier is retained indefinitely.
+
+### Pinecone
+
+- **What:** A vector database for storing document, code and knowledge-base vectors for semantic search and RAG.
+- **Free:** Starter free tier with 2GB storage, 2M write units, 1M read units and 1GB egress per month; up to 5 indexes, each with up to 100 namespaces.
+- **Card:** Not required.
+- **How to claim:**
+  1. Sign up for the Starter free tier by email at [https://www.pinecone.io/pricing/](https://www.pinecone.io/pricing/).
+  2. Create an API key in the console.
+- **Traps (tested 2026-12-06):** The free tier is limited to AWS us-east-1, 1 project and up to 2 users; the console showed Storage 0GB/2GB, WUs 0/2M and RUs 0/1M, confirming the allowance.
 
 ---
 
@@ -315,4 +326,4 @@ These do not search the web either — they are voice APIs: speech-to-text and t
 
 PRs adding new search-class freebies or correcting dead offers are welcome. One inclusion rule: **personally registered and verified in the console**. Use the fixed format: what it is / how much (with approx. call counts) / card required? / claim steps / traps / verification date. No rumors, no copied lists.
 
-Last verified: 2026-11-22.
+Last verified: 2026-12-06.
