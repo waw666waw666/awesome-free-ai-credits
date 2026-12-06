@@ -8,7 +8,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-22272e.svg?style=flat-square" alt="License"></a>
   <img src="https://img.shields.io/badge/Verified-2026--12--07-brightgreen.svg?style=flat-square" alt="Verified">
-  <img src="https://img.shields.io/badge/Providers-16-blue.svg?style=flat-square" alt="Providers">
+  <img src="https://img.shields.io/badge/Providers-17-blue.svg?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Credit%20Card-Not%20Required-success.svg?style=flat-square" alt="No credit card">
 </p>
 
@@ -146,13 +146,14 @@
 
 ## 配套区：嵌入、重排与向量库（不搜网页）
 
-下面三家**自己不搜网页**，单放一区，不混进上面的搜索名单。它们是搜索引擎内部的零件：把文字变成向量（嵌入）、把搜出来的结果重新排序（重排）、把向量存起来检索（向量库）。做 RAG、做自己的站内搜索时会用到，额度也是真的，所以收进来，但说清它们不是搜索引擎。
+下面四家**自己不搜网页**，单放一区，不混进上面的搜索名单。它们是搜索引擎内部的零件：把文字变成向量（嵌入）、把搜出来的结果重新排序（重排）、把向量存起来检索（向量库）。做 RAG、做自己的站内搜索时会用到，额度也是真的，所以收进来，但说清它们不是搜索引擎。
 
 | 服务 | 是什么 | 薅多少 | 绑卡 | 刷新 |
 | :--- | :--- | :--- | :---: | :--- |
 | [Voyage AI](#voyage-ai) | 嵌入 + 重排 API | **每模型 2 亿 token ≈ 约 100 万次短文本嵌入** | 否 | 一次性（按账号） |
 | [Mixedbread](#mixedbread) | 嵌入 + 重排 + 自有数据搜索 API | **$5 新手额度 ≈ 约 1,250 次语义搜索** | 否 | 一次性 |
 | [Pinecone](#pinecone) | 向量数据库 | **2GB 存储 + 每月 200 万 write units / 100 万 read units** | 否 | 每月 |
+| [Qdrant](#qdrant) | 托管向量数据库 | **免费集群 0.5 vCPU / 1GB RAM / 4GB 磁盘** | 否 | 永久免费 |
 
 ### Voyage AI
 
@@ -184,6 +185,16 @@
   1. 在 [https://www.pinecone.io/pricing/](https://www.pinecone.io/pricing/) 用邮箱注册 Starter 免费档。
   2. 进控制台创建 API key。
 - **坑**（2026-12-06 实测）：免费档只能用 AWS us-east-1，1 个 project、最多 2 个用户；控制台实查 Storage 0GB/2GB、WUs 0/2M、RUs 0/1M，额度已到账。
+
+### Qdrant
+
+- **是什么**：Qdrant Cloud 托管向量数据库，存文档向量并做语义搜索和 RAG。不是 VPS，不能装系统或跑任意程序，也没有可用的出口 IP。
+- **薅多少**：免费集群 1 个节点、0.5 vCPU、1GB RAM、4GB 磁盘，约能装 100 万个 768 维向量。
+- **绑不绑卡**：不绑。
+- **怎么领**：
+  1. 在 [https://qdrant.tech/cloud/](https://qdrant.tech/cloud/) 用邮箱注册。
+  2. 创建 Free Tier 集群并保存自动生成的 API key。
+- **坑**（2026-12-07 实测）：集群状态 HEALTHY；免费集群闲置 1 周会被暂停，4 周不重新激活会被删除。
 
 ---
 
