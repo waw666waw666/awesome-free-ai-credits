@@ -8,7 +8,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-22272e.svg?style=flat-square" alt="License"></a>
   <img src="https://img.shields.io/badge/Verified-2026--12--07-brightgreen.svg?style=flat-square" alt="Verified">
-  <img src="https://img.shields.io/badge/Providers-16-blue.svg?style=flat-square" alt="Providers">
+  <img src="https://img.shields.io/badge/Providers-17-blue.svg?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Credit%20Card-Not%20Required-success.svg?style=flat-square" alt="No credit card">
 </p>
 
@@ -153,6 +153,7 @@ The three below **do not search the web**. They live in their own zone, separate
 | [Voyage AI](#voyage-ai) | Embedding + rerank API | **200M tokens per model ≈ ~1M short-text embeddings** | No | One-time per account |
 | [Mixedbread](#mixedbread) | Embedding + rerank + search over your own data | **$5 Starter credit ≈ ~1,250 semantic searches** | No | One-time |
 | [Pinecone](#pinecone) | Vector database | **2GB storage + 2M write units / 1M read units per month** | No | Monthly |
+| [Qdrant](#qdrant) | Hosted vector database | **Free cluster: 0.5 vCPU / 1GB RAM / 4GB disk** | No | Permanently free |
 
 ### Voyage AI
 
@@ -184,6 +185,16 @@ The three below **do not search the web**. They live in their own zone, separate
   1. Sign up for the Starter free tier by email at [https://www.pinecone.io/pricing/](https://www.pinecone.io/pricing/).
   2. Create an API key in the console.
 - **Traps (tested 2026-12-06):** The free tier is limited to AWS us-east-1, 1 project and up to 2 users; the console showed Storage 0GB/2GB, WUs 0/2M and RUs 0/1M, confirming the allowance.
+
+### Qdrant
+
+- **What:** Qdrant Cloud, a hosted vector database for semantic search and RAG. It is not a VPS: you cannot install an OS, run arbitrary programs, or use it as an egress IP.
+- **Free:** One free single-node cluster with 0.5 vCPU, 1GB RAM and 4GB disk, enough for roughly one million 768-dimension vectors.
+- **Card:** Not required.
+- **How to claim:**
+  1. Sign up by email at [https://qdrant.tech/cloud/](https://qdrant.tech/cloud/).
+  2. Create a Free Tier cluster and save the generated API key.
+- **Traps (tested 2026-12-07):** Our cluster was HEALTHY. Free clusters suspend after one week of inactivity and are deleted after four weeks if not reactivated.
 
 ---
 
