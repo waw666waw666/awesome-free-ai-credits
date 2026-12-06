@@ -8,7 +8,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-22272e.svg?style=flat-square" alt="License"></a>
   <img src="https://img.shields.io/badge/Verified-2026--12--06-brightgreen.svg?style=flat-square" alt="Verified">
-  <img src="https://img.shields.io/badge/Providers-11-blue.svg?style=flat-square" alt="Providers">
+  <img src="https://img.shields.io/badge/Providers-12-blue.svg?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Credit%20Card-Not%20Required-success.svg?style=flat-square" alt="No credit card">
 </p>
 
@@ -38,7 +38,7 @@
 
 - [总表](#总表)
 - [怎么选](#怎么选)
-- [Keenable](#keenable) · [Exa](#exa) · [Tavily](#tavily) · [Tabstack](#tabstack) · [cloro](#cloro) · [Voyage AI](#voyage-ai) · [Mixedbread](#mixedbread) · [SocialCrawl](#socialcrawl) · [ScraperAPI](#scraperapi) · [Crawl4AI](#crawl4ai) · [Plugsky](#plugsky)
+- [Keenable](#keenable) · [Exa](#exa) · [Tavily](#tavily) · [Tabstack](#tabstack) · [cloro](#cloro) · [Voyage AI](#voyage-ai) · [Mixedbread](#mixedbread) · [Pinecone](#pinecone) · [SocialCrawl](#socialcrawl) · [ScraperAPI](#scraperapi) · [Crawl4AI](#crawl4ai) · [Plugsky](#plugsky)
 - [配套区：嵌入与重排（不搜网页）](#配套区嵌入与重排不搜网页)
 - [配套区二：数据抓取（不搜网页）](#配套区二数据抓取不搜网页)
 - [配套区三：语音（转写与合成）](#配套区三语音转写与合成)
@@ -128,14 +128,15 @@
 
 ---
 
-## 配套区：嵌入与重排（不搜网页）
+## 配套区：嵌入、重排与向量库（不搜网页）
 
-下面两家**自己不搜网页**，单放一区，不混进上面的搜索名单。它们是搜索引擎内部的零件：把文字变成向量（嵌入）、把搜出来的结果重新排序（重排）。做 RAG、做自己的站内搜索时会用到，额度也是真的，所以收进来，但说清它们不是搜索引擎。
+下面三家**自己不搜网页**，单放一区，不混进上面的搜索名单。它们是搜索引擎内部的零件：把文字变成向量（嵌入）、把搜出来的结果重新排序（重排）、把向量存起来检索（向量库）。做 RAG、做自己的站内搜索时会用到，额度也是真的，所以收进来，但说清它们不是搜索引擎。
 
 | 服务 | 是什么 | 薅多少 | 绑卡 | 刷新 |
 | :--- | :--- | :--- | :---: | :--- |
 | [Voyage AI](#voyage-ai) | 嵌入 + 重排 API | **每模型 2 亿 token ≈ 约 100 万次短文本嵌入** | 否 | 一次性（按账号） |
 | [Mixedbread](#mixedbread) | 嵌入 + 重排 + 自有数据搜索 API | **$5 新手额度 ≈ 约 1,250 次语义搜索** | 否 | 一次性 |
+| [Pinecone](#pinecone) | 向量数据库 | **2GB 存储 + 每月 200 万 write units / 100 万 read units** | 否 | 每月 |
 
 ### Voyage AI
 
@@ -157,6 +158,16 @@
   2. 在平台控制台创建 API key。
   3. 调用 `https://api.mixedbread.com/v1`，请求头 `Authorization: Bearer <key>`。
 - **坑**（2026-11-22 实测）：只有一次性 $5，我们实测余额 $4.98；厂商原文称免费档数据会被无限期保留。
+
+### Pinecone
+
+- **是什么**：向量数据库，存文档、代码、知识库的向量，用来做语义搜索和 RAG。
+- **薅多少**：Starter 免费档 2GB 存储，每月 200 万 write units、100 万 read units、1GB 出口流量；最多 5 个 indexes，每个 index 最多 100 个 namespaces。
+- **绑不绑卡**：不绑。
+- **怎么领**：
+  1. 在 [https://www.pinecone.io/pricing/](https://www.pinecone.io/pricing/) 用邮箱注册 Starter 免费档。
+  2. 进控制台创建 API key。
+- **坑**（2026-12-06 实测）：免费档只能用 AWS us-east-1，1 个 project、最多 2 个用户；控制台实查 Storage 0GB/2GB、WUs 0/2M、RUs 0/1M，额度已到账。
 
 ---
 
