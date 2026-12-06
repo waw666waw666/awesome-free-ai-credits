@@ -8,7 +8,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-22272e.svg?style=flat-square" alt="License"></a>
   <img src="https://img.shields.io/badge/Verified-2026--12--07-brightgreen.svg?style=flat-square" alt="Verified">
-  <img src="https://img.shields.io/badge/Providers-14-blue.svg?style=flat-square" alt="Providers">
+  <img src="https://img.shields.io/badge/Providers-15-blue.svg?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Credit%20Card-Not%20Required-success.svg?style=flat-square" alt="No credit card">
 </p>
 
@@ -42,6 +42,7 @@
 - [配套区：嵌入与重排（不搜网页）](#配套区嵌入与重排不搜网页)
 - [配套区二：数据抓取（不搜网页）](#配套区二数据抓取不搜网页)
 - [配套区三：语音（转写与合成）](#配套区三语音转写与合成)
+- [配套区四：文档解析（不搜网页）](#配套区四文档解析不搜网页)
 - [本清单的规矩](#本清单的规矩)
 - [贡献](#贡献)
 
@@ -354,6 +355,26 @@
   2. 在控制台 API Keys 页创建 key（只显示一次，存好）。
   3. 调用 `POST https://api.tryhakim.ai/v1/audio/speech`，请求头 `Authorization: Bearer <key>`。
 - **坑**（2026-12-06 实测）：验证链接要在浏览器里打开并点 Verify my email 才激活，只请求链接不算；key 实调 `GET /v1/audio/voices` 返回 200、50 个预设声音，已验证可用。付费档 Starter $4.50/月起（100,000 credits）。
+
+## 配套区四：文档解析（不搜网页）
+
+这一家不搜网页，是把 PDF、图片、表格和扫描件读成 Markdown 与结构化数据的零件，适合给搜索和 RAG 做文档入库。
+
+| 服务 | 是什么 | 薅多少 | 绑卡 | 刷新 |
+| :--- | :--- | :--- | :---: | :--- |
+| [LandingAI](#landingai) | 文档解析与字段提取 API | **注册 1,000 credits ≈ $10** | 否 | 一次性，90 天有效 |
+
+### LandingAI
+
+- **是什么**：Agentic Document Extraction 文档解析 API，把 PDF、图片、表格、扫描件和表单读成 Markdown 与结构化数据。
+- **薅多少**：新用户 1,000 free credits；每 credit $0.01，折合 $10。普通文档每页约 1.5 credits，约够处理 600 多页，简单电子 PDF 可处理更多。
+- **绑不绑卡**：不绑，自动充值可关。
+- **怎么领**：
+  1. 在 [https://landing.ai/pricing-agentic-apis](https://landing.ai/pricing-agentic-apis) 用邮箱注册 Explore 免费档。
+  2. 完成引导后进控制台创建 API key。
+- **坑**（2026-12-06 实测）：免费 credits 90 天过期，不按月刷新；我们实测 Available credits 1,000、Used 0、Auto recharge off。
+
+---
 
 ## 本清单的规矩
 
