@@ -8,7 +8,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-22272e.svg?style=flat-square" alt="License"></a>
   <img src="https://img.shields.io/badge/Verified-2026--12--07-brightgreen.svg?style=flat-square" alt="Verified">
-  <img src="https://img.shields.io/badge/Providers-15-blue.svg?style=flat-square" alt="Providers">
+  <img src="https://img.shields.io/badge/Providers-16-blue.svg?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Credit%20Card-Not%20Required-success.svg?style=flat-square" alt="No credit card">
 </p>
 
@@ -43,6 +43,7 @@
 - [配套区二：数据抓取（不搜网页）](#配套区二数据抓取不搜网页)
 - [配套区三：语音（转写与合成）](#配套区三语音转写与合成)
 - [配套区四：文档解析（不搜网页）](#配套区四文档解析不搜网页)
+- [配套区五：表格预测（不搜网页）](#配套区五表格预测不搜网页)
 - [本清单的规矩](#本清单的规矩)
 - [贡献](#贡献)
 
@@ -373,6 +374,26 @@
   1. 在 [https://landing.ai/pricing-agentic-apis](https://landing.ai/pricing-agentic-apis) 用邮箱注册 Explore 免费档。
   2. 完成引导后进控制台创建 API key。
 - **坑**（2026-12-06 实测）：免费 credits 90 天过期，不按月刷新；我们实测 Available credits 1,000、Used 0、Auto recharge off。
+
+---
+
+## 配套区五：表格预测（不搜网页）
+
+这一家不搜网页，是给表格数据做分类和回归预测的模型 API。这里的 token 是表格预测计费单位，不是聊天模型 token。
+
+| 服务 | 是什么 | 薅多少 | 绑卡 | 刷新 |
+| :--- | :--- | :--- | :---: | :--- |
+| [Prior Labs](#prior-labs) | TabPFN 表格预测 API | **每天 5,000,000 tokens；前 14 天月额度 20,000,000，之后每月 5,000,000** | 否 | 每天 / 每月 |
+
+### Prior Labs
+
+- **是什么**：TabPFN-4-Plus 表格数据预测模型平台，可通过 Python SDK、REST API 和 MCP 做分类与回归预测。
+- **薅多少**：每天 5,000,000 tokens；前 14 天月额度 20,000,000 tokens，之后每月 5,000,000 tokens。
+- **绑不绑卡**：不绑。
+- **怎么领**：
+  1. 在 [https://priorlabs.ai/pricing](https://priorlabs.ai/pricing) 用邮箱注册 Free 档。
+  2. 完成邮箱验证后进控制台创建 API key。
+- **坑**（2026-12-06 实测）：20,000,000 的前两周月额度到 2026-12-20，之后降为每月 5,000,000；我们实测用量为 0，key 页面默认 30 天有效。
 
 ---
 
