@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-22272e.svg?style=flat-square" alt="License"></a>
-  <img src="https://img.shields.io/badge/Verified-2026--11--28-brightgreen.svg?style=flat-square" alt="Verified">
+  <img src="https://img.shields.io/badge/Verified-2026--12--06-brightgreen.svg?style=flat-square" alt="Verified">
   <img src="https://img.shields.io/badge/Providers-11-blue.svg?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Credit%20Card-Not%20Required-success.svg?style=flat-square" alt="No credit card">
 </p>
@@ -231,6 +231,7 @@
 | [Cartesia](#cartesia) | 语音 API（TTS / 语音代理） | **每月 20,000 credits + $1** | 否 | 每月 |
 | [Fish Audio](#fish-audio) | TTS API | **S2.1 Pro 免费不限量（到 2026-11-30）** | 否 | 限时 |
 | [HeyGen](#heygen) | TTS API（Voice Turbo） | **免费模型 $0/百万字符（到 2026-11-30）** | 否 | 限时 |
+| [Hakim AI](#hakim-ai) | 阿拉伯语优先 TTS / STT API | **每月 10,000 credits** | 否 | 每月 |
 
 ### Speechmatics
 
@@ -304,6 +305,18 @@
 - **坑**（2026-11-24 实测）：建 key 强制手机验证，要先备一个能收短信的号码；output_format 必须带 encoding，只给 num_channels 会报 400。
 
 ---
+
+### Hakim AI
+
+- **是什么**：阿拉伯语优先的语音 API，TTS + STT + 声音克隆，15 种阿拉伯方言。
+- **薅多少**：免费档每月 10,000 credits，每月刷新；约等于 10,000 个快速模型字符或约 50 分钟转写，另每月 1 次即时声音克隆、5 把 API key、10 请求/分钟。
+- **模型与计价**：`hakim-fast-v1`（Saree' v1.3，最快，32 种语言）1.0 credits/字符；`hakim-v2`（Faseeh v2，高质量+非语言标签，41 种语言）1.5 credits/字符；`hakim-v3`（Mulhim v3，高质量+标签+文字生成声音，41 种语言）2.0 credits/字符。
+- **绑不绑卡**：不绑。
+- **怎么领**：
+  1. 在 [https://www.tryhakim.ai/en/pricing](https://www.tryhakim.ai/en/pricing) 用邮箱注册并点验证链接激活。
+  2. 在控制台 API Keys 页创建 key（只显示一次，存好）。
+  3. 调用 `POST https://api.tryhakim.ai/v1/audio/speech`，请求头 `Authorization: Bearer <key>`。
+- **坑**（2026-12-06 实测）：验证链接要在浏览器里打开并点 Verify my email 才激活，只请求链接不算；key 实调 `GET /v1/audio/voices` 返回 200、50 个预设声音，已验证可用。付费档 Starter $4.50/月起（100,000 credits）。
 
 ## 本清单的规矩
 
