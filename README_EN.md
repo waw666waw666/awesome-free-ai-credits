@@ -8,7 +8,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-22272e.svg?style=flat-square" alt="License"></a>
   <img src="https://img.shields.io/badge/Verified-2026--12--07-brightgreen.svg?style=flat-square" alt="Verified">
-  <img src="https://img.shields.io/badge/Providers-15-blue.svg?style=flat-square" alt="Providers">
+  <img src="https://img.shields.io/badge/Providers-16-blue.svg?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Credit%20Card-Not%20Required-success.svg?style=flat-square" alt="No credit card">
 </p>
 
@@ -43,6 +43,7 @@ Most AI models and agents can't browse the web: ask one about today's news, the 
 - [Add-on zone 2: data scraping (not web search)](#add-on-zone-2-data-scraping-not-web-search)
 - [Add-on zone 3: voice (transcription and synthesis)](#add-on-zone-3-voice-transcription-and-synthesis)
 - [Add-on zone 4: document parsing (not web search)](#add-on-zone-4-document-parsing-not-web-search)
+- [Add-on zone 5: tabular prediction (not web search)](#add-on-zone-5-tabular-prediction-not-web-search)
 - [Rules of this list](#rules-of-this-list)
 - [Contributing](#contributing)
 
@@ -360,6 +361,26 @@ This provider does not search the web. It turns PDFs, images, tables and scans i
   1. Sign up by email for the Explore plan at [https://landing.ai/pricing-agentic-apis](https://landing.ai/pricing-agentic-apis).
   2. Finish onboarding and create an API key in the console.
 - **Traps (tested 2026-12-06):** Free credits expire after 90 days and do not refresh monthly. Our account showed 1,000 available credits, 0 used and auto-recharge off.
+
+---
+
+## Add-on zone 5: tabular prediction (not web search)
+
+This provider does not search the web. It runs classification and regression prediction over tabular data. Its tokens are a tabular-prediction billing unit, not chat-model tokens.
+
+| Provider | What | Free | Card? | Renews |
+|---|---|---|---|---|
+| [Prior Labs](#prior-labs) | TabPFN tabular prediction API | **5,000,000 tokens/day; 20,000,000 monthly budget for the first 14 days, then 5,000,000/month** | No | Daily / monthly |
+
+### Prior Labs
+
+- **What:** The TabPFN-4-Plus tabular prediction platform, available through a Python SDK, REST API and MCP for classification and regression.
+- **Free:** 5,000,000 tokens per day, with a 20,000,000-token monthly budget for the first 14 days and 5,000,000 tokens per month afterwards.
+- **Card:** Not required.
+- **How to claim:**
+  1. Sign up by email for the Free plan at [https://priorlabs.ai/pricing](https://priorlabs.ai/pricing).
+  2. Verify the email, then create an API key in the console.
+- **Traps (tested 2026-12-06):** The 20,000,000-token first-two-weeks monthly budget runs until 2026-12-20, then drops to 5,000,000 per month. Our tested usage was 0, and the key page defaulted to a 30-day expiry.
 
 ---
 
