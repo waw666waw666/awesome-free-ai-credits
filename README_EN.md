@@ -8,7 +8,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-22272e.svg?style=flat-square" alt="License"></a>
   <img src="https://img.shields.io/badge/Verified-2026--12--07-brightgreen.svg?style=flat-square" alt="Verified">
-  <img src="https://img.shields.io/badge/Providers-14-blue.svg?style=flat-square" alt="Providers">
+  <img src="https://img.shields.io/badge/Providers-15-blue.svg?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Credit%20Card-Not%20Required-success.svg?style=flat-square" alt="No credit card">
 </p>
 
@@ -42,6 +42,7 @@ Most AI models and agents can't browse the web: ask one about today's news, the 
 - [Add-on zone: embeddings and reranking (not web search)](#add-on-zone-embeddings-and-reranking-not-web-search)
 - [Add-on zone 2: data scraping (not web search)](#add-on-zone-2-data-scraping-not-web-search)
 - [Add-on zone 3: voice (transcription and synthesis)](#add-on-zone-3-voice-transcription-and-synthesis)
+- [Add-on zone 4: document parsing (not web search)](#add-on-zone-4-document-parsing-not-web-search)
 - [Rules of this list](#rules-of-this-list)
 - [Contributing](#contributing)
 
@@ -339,6 +340,26 @@ These do not search the web either — they are voice APIs: speech-to-text and t
   2. Create an API key on the developer platform [https://platform.heygen.com](https://platform.heygen.com).
   3. Call `POST https://api.heygen.com/v3/models/audio/tts` with header `X-Api-Key: <key>`.
 - **Traps (tested 2026-11-24):** Creating a key forces phone verification — have an SMS-capable number ready; output_format must include encoding, num_channels alone returns a 400.
+
+---
+
+## Add-on zone 4: document parsing (not web search)
+
+This provider does not search the web. It turns PDFs, images, tables and scans into Markdown and structured data, which is useful for document ingestion before search or RAG.
+
+| Provider | What | Free | Card? | Renews |
+|---|---|---|---|---|
+| [LandingAI](#landingai) | Document parsing and field extraction API | **1,000 credits on signup ≈ $10** | No | One-time, valid 90 days |
+
+### LandingAI
+
+- **What:** Agentic Document Extraction APIs that turn PDFs, images, tables, scans and forms into Markdown and structured data.
+- **Free:** 1,000 free credits for new users. Each credit costs $0.01, so the grant is worth $10. A typical document uses about 1.5 credits per page, enough for roughly 600+ pages; simple digital PDFs can go further.
+- **Card:** Not required, and auto-recharge can stay off.
+- **How to claim:**
+  1. Sign up by email for the Explore plan at [https://landing.ai/pricing-agentic-apis](https://landing.ai/pricing-agentic-apis).
+  2. Finish onboarding and create an API key in the console.
+- **Traps (tested 2026-12-06):** Free credits expire after 90 days and do not refresh monthly. Our account showed 1,000 available credits, 0 used and auto-recharge off.
 
 ---
 
