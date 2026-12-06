@@ -8,7 +8,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-22272e.svg?style=flat-square" alt="License"></a>
   <img src="https://img.shields.io/badge/Verified-2026--12--06-brightgreen.svg?style=flat-square" alt="Verified">
-  <img src="https://img.shields.io/badge/Providers-12-blue.svg?style=flat-square" alt="Providers">
+  <img src="https://img.shields.io/badge/Providers-13-blue.svg?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Credit%20Card-Not%20Required-success.svg?style=flat-square" alt="No credit card">
 </p>
 
@@ -38,7 +38,7 @@
 
 - [总表](#总表)
 - [怎么选](#怎么选)
-- [Keenable](#keenable) · [Exa](#exa) · [Tavily](#tavily) · [Tabstack](#tabstack) · [cloro](#cloro) · [Voyage AI](#voyage-ai) · [Mixedbread](#mixedbread) · [Pinecone](#pinecone) · [SocialCrawl](#socialcrawl) · [ScraperAPI](#scraperapi) · [Crawl4AI](#crawl4ai) · [Plugsky](#plugsky)
+- [Keenable](#keenable) · [Exa](#exa) · [Tavily](#tavily) · [Tabstack](#tabstack) · [cloro](#cloro) · [Voyage AI](#voyage-ai) · [Mixedbread](#mixedbread) · [Pinecone](#pinecone) · [SocialCrawl](#socialcrawl) · [ScraperAPI](#scraperapi) · [Crawl4AI](#crawl4ai) · [Plugsky](#plugsky) · [Scrapfly](#scrapfly)
 - [配套区：嵌入与重排（不搜网页）](#配套区嵌入与重排不搜网页)
 - [配套区二：数据抓取（不搜网页）](#配套区二数据抓取不搜网页)
 - [配套区三：语音（转写与合成）](#配套区三语音转写与合成)
@@ -181,6 +181,7 @@
 | [ScraperAPI](#scraperapi) | 网页抓取 API（绕反爬） | **首 7 天 5000 credits，之后每月 1000** | 否 | 试用 7 天，之后每月 |
 | [Crawl4AI](#crawl4ai) | 网页抓取 API | **每月 1000 credits ≈ 约 1 万普通页** | 否 | 每月（1 日重置） |
 | [Plugsky](#plugsky) | 代理 + 抓取 API（OpenAI 兼容） | **每天 100 次请求 + 5 万 token** | 否 | 每天 |
+| [Scrapfly](#scrapfly) | 网页抓取 API（JS 渲染/住宅代理/截图） | **每月 1,000 credits** | 否 | 每月 |
 
 ### SocialCrawl
 
@@ -226,6 +227,17 @@
   2. 填邮箱验证码（6 位，10 分钟有效）。
   3. 进控制台，注册弹窗里直接给完整 API key，当场复制保存。
 - **坑**（2026-11-28 实测）：完整 key 只在注册弹窗显示一次，关了只剩掩码；2 把 key 上限已满，要新建得先吊销一把再建。
+
+### Scrapfly
+
+- **是什么**：网页抓取 API，可抓普通网页，也可开 JS 渲染、住宅代理和截图。
+- **薅多少**：免费档每月 1,000 credits，5 并发；基础请求 1 credit，JS rendering 额外 +5，residential proxy 额外 +25，screenshot 60 credits。
+- **绑不绑卡**：不绑。
+- **怎么领**：
+  1. 在 [https://scrapfly.io/pricing](https://scrapfly.io/pricing) 用邮箱注册免费档。
+  2. 点邮箱验证链接激活。
+  3. 进控制台，default 项目会自动生成 LIVE 与 TEST API key。
+- **坑**（2026-12-06 实测）：控制台显示 Free plan Active、0/1,000 credits、2027-01-06 续期；免费档只能有 1 个项目，开住宅代理和截图烧额度很快。
 
 ---
 
