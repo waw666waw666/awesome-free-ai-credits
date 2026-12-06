@@ -8,7 +8,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-22272e.svg?style=flat-square" alt="License"></a>
   <img src="https://img.shields.io/badge/Verified-2026--12--06-brightgreen.svg?style=flat-square" alt="Verified">
-  <img src="https://img.shields.io/badge/Providers-12-blue.svg?style=flat-square" alt="Providers">
+  <img src="https://img.shields.io/badge/Providers-13-blue.svg?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Credit%20Card-Not%20Required-success.svg?style=flat-square" alt="No credit card">
 </p>
 
@@ -38,7 +38,7 @@ Most AI models and agents can't browse the web: ask one about today's news, the 
 
 - [The haul at a glance](#the-haul-at-a-glance)
 - [Which one should I pick?](#which-one-should-i-pick)
-- [Keenable](#keenable) · [Exa](#exa) · [Tavily](#tavily) · [Tabstack](#tabstack) · [cloro](#cloro) · [Voyage AI](#voyage-ai) · [Mixedbread](#mixedbread) · [Pinecone](#pinecone) · [SocialCrawl](#socialcrawl) · [ScraperAPI](#scraperapi) · [Crawl4AI](#crawl4ai) · [Plugsky](#plugsky)
+- [Keenable](#keenable) · [Exa](#exa) · [Tavily](#tavily) · [Tabstack](#tabstack) · [cloro](#cloro) · [Voyage AI](#voyage-ai) · [Mixedbread](#mixedbread) · [Pinecone](#pinecone) · [SocialCrawl](#socialcrawl) · [ScraperAPI](#scraperapi) · [Crawl4AI](#crawl4ai) · [Plugsky](#plugsky) · [Scrapfly](#scrapfly)
 - [Add-on zone: embeddings and reranking (not web search)](#add-on-zone-embeddings-and-reranking-not-web-search)
 - [Add-on zone 2: data scraping (not web search)](#add-on-zone-2-data-scraping-not-web-search)
 - [Add-on zone 3: voice (transcription and synthesis)](#add-on-zone-3-voice-transcription-and-synthesis)
@@ -181,6 +181,7 @@ These do not search the web either — they fetch page content or pull ready-mad
 | [ScraperAPI](#scraperapi) | Web scraping API (anti-bot bypass) | **5,000 credits for the first 7 days, then 1,000/month** | No | 7-day trial, then monthly |
 | [Crawl4AI](#crawl4ai) | Web scraping API | **1,000 credits/month ≈ ~10,000 plain pages** | No | Monthly (resets on the 1st) |
 | [Plugsky](#plugsky) | Proxy + scraping API (OpenAI-compatible) | **100 requests + 50K tokens/day** | No | Daily |
+| [Scrapfly](#scrapfly) | Web scraping API (JS rendering / residential proxy / screenshots) | **1,000 credits/month** | No | Monthly |
 
 ### SocialCrawl
 
@@ -226,6 +227,17 @@ These do not search the web either — they fetch page content or pull ready-mad
   2. Enter the 6-digit email code (valid 10 minutes).
   3. The full API key is shown in the signup popup — copy and save it on the spot.
 - **Traps (tested 2026-11-28):** The full key is shown only once in the signup popup; afterwards only masked values remain. The 2-key limit is already full, so a new key requires revoking one first.
+
+### Scrapfly
+
+- **What:** A web scraping API for plain pages, with optional JS rendering, residential proxies and screenshots.
+- **Free:** 1,000 credits/month on the free tier, 5 concurrent requests; a basic request costs 1 credit, JS rendering adds 5, residential proxy adds 25, and a screenshot costs 60 credits.
+- **Card:** Not required.
+- **How to claim:**
+  1. Sign up for the free tier by email at [https://scrapfly.io/pricing](https://scrapfly.io/pricing).
+  2. Click the email verification link to activate the account.
+  3. Open the console; the default project auto-generates LIVE and TEST API keys.
+- **Traps (tested 2026-12-06):** The console showed Free plan Active, 0/1,000 credits and renewal on 2027-01-06; the free tier allows only 1 project, and residential proxies and screenshots burn credits fast.
 
 ---
 
