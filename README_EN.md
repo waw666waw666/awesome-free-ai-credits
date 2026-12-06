@@ -7,8 +7,8 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-22272e.svg?style=flat-square" alt="License"></a>
-  <img src="https://img.shields.io/badge/Verified-2026--12--06-brightgreen.svg?style=flat-square" alt="Verified">
-  <img src="https://img.shields.io/badge/Providers-13-blue.svg?style=flat-square" alt="Providers">
+  <img src="https://img.shields.io/badge/Verified-2026--12--07-brightgreen.svg?style=flat-square" alt="Verified">
+  <img src="https://img.shields.io/badge/Providers-14-blue.svg?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Credit%20Card-Not%20Required-success.svg?style=flat-square" alt="No credit card">
 </p>
 
@@ -38,7 +38,7 @@ Most AI models and agents can't browse the web: ask one about today's news, the 
 
 - [The haul at a glance](#the-haul-at-a-glance)
 - [Which one should I pick?](#which-one-should-i-pick)
-- [Keenable](#keenable) · [Exa](#exa) · [Tavily](#tavily) · [Tabstack](#tabstack) · [cloro](#cloro) · [Voyage AI](#voyage-ai) · [Mixedbread](#mixedbread) · [Pinecone](#pinecone) · [SocialCrawl](#socialcrawl) · [ScraperAPI](#scraperapi) · [Crawl4AI](#crawl4ai) · [Plugsky](#plugsky) · [Scrapfly](#scrapfly)
+- [Keenable](#keenable) · [Exa](#exa) · [Tavily](#tavily) · [Tabstack](#tabstack) · [cloro](#cloro) · [SpecStream](#specstream) · [Voyage AI](#voyage-ai) · [Mixedbread](#mixedbread) · [Pinecone](#pinecone) · [SocialCrawl](#socialcrawl) · [ScraperAPI](#scraperapi) · [Crawl4AI](#crawl4ai) · [Plugsky](#plugsky) · [Scrapfly](#scrapfly)
 - [Add-on zone: embeddings and reranking (not web search)](#add-on-zone-embeddings-and-reranking-not-web-search)
 - [Add-on zone 2: data scraping (not web search)](#add-on-zone-2-data-scraping-not-web-search)
 - [Add-on zone 3: voice (transcription and synthesis)](#add-on-zone-3-voice-transcription-and-synthesis)
@@ -56,6 +56,7 @@ Most AI models and agents can't browse the web: ask one about today's news, the 
 | [Tavily](#tavily) | Search API for AI agents | **1,000 credits/mo ≈ ~1,000 basic searches** | No | Monthly |
 | [Tabstack](#tabstack) | Web access API (extract / research) | **10,000 credits ≈ ~1,000 page extracts** | No | One-time trial |
 | [cloro](#cloro) | Search API (Google + AI answers) | **500 credits/mo ≈ ~166 searches** | No | Monthly |
+| [SpecStream](#specstream) | Search + page extraction API | **$2 on signup ≈ ~2,000 fast searches or 2,500 extracted pages** | No | One-time |
 
 ---
 
@@ -125,6 +126,19 @@ Most AI models and agents can't browse the web: ask one about today's news, the 
   2. Open the dashboard [https://dashboard.cloro.dev](https://dashboard.cloro.dev) and create a key on the API keys page.
   3. Call `POST https://api.cloro.dev/v1/monitor/google` with header `Authorization: Bearer <key>`.
 - **Traps (tested 2026-11-24):** The sign-up page has a Cloudflare human check that fails in some network environments — retry from a regular browser environment; synchronous (SYNC) requests carry a +2 credit surcharge, so use async calls (3 credits each) for bulk work; 1 concurrent job; the quota is small, light use only.
+
+---
+
+## SpecStream
+
+- **What:** Search, page-text extraction and deep-search APIs for agents that need live web research, readable pages and structured results.
+- **Free:** $2 credit on signup. Fast search costs $1 per 1,000 searches, standard search $5 per 1,000, and Extract costs $0.80 per 1,000 pages, so $2 covers roughly 2,000 fast searches, 400 standard searches or 2,500 extracted pages.
+- **Card:** Not required.
+- **How to claim:**
+  1. Sign up by email at [https://specstream.ai/pricing](https://specstream.ai/pricing).
+  2. Open the console; a Search API key is created automatically and can be viewed on the keys page.
+  3. The MCP endpoint is `https://api.specstream.ai/mcp`.
+- **Traps (tested 2026-12-06):** The $2 is one-time credit, not a monthly refresh. Our tested balance was $1.995 after a $0.005 Search API charge. The key showed Active, No limit and No expiry.
 
 ---
 
