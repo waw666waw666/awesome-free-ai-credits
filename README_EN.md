@@ -8,7 +8,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-22272e.svg?style=flat-square" alt="License"></a>
   <img src="https://img.shields.io/badge/Verified-2026--12--07-brightgreen.svg?style=flat-square" alt="Verified">
-  <img src="https://img.shields.io/badge/Providers-18-blue.svg?style=flat-square" alt="Providers">
+  <img src="https://img.shields.io/badge/Providers-19-blue.svg?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Credit%20Card-Not%20Required-success.svg?style=flat-square" alt="No credit card">
 </p>
 
@@ -45,6 +45,7 @@ Most AI models and agents can't browse the web: ask one about today's news, the 
 - [Add-on zone 4: document parsing (not web search)](#add-on-zone-4-document-parsing-not-web-search)
 - [Add-on zone 5: tabular prediction (not web search)](#add-on-zone-5-tabular-prediction-not-web-search)
 - [Add-on zone 6: code editing and code search (not web search)](#add-on-zone-6-code-editing-and-code-search-not-web-search)
+- [Add-on zone 7: automation (not web search)](#add-on-zone-7-automation-not-web-search)
 - [Rules of this list](#rules-of-this-list)
 - [Contributing](#contributing)
 
@@ -413,6 +414,26 @@ This provider does not search the web. It offers model APIs for fast code edits 
   1. Sign up by email for the Free plan at [https://www.morphllm.com/pricing](https://www.morphllm.com/pricing).
   2. Open the email verification link, then create an API key in the console.
 - **Traps (tested 2026-12-07):** The account page shows Free $0/seat/month with no payment method on file; the pricing page says "200 req / free every month". Small allowance, light trial use only.
+
+---
+
+## Add-on zone 7: automation (not web search)
+
+This one does not search the web. It is an RPA automation platform for building robot workflows that click through pages and process spreadsheets.
+
+| Provider | What | Free | Card? | Renews |
+|---|---|---|---|---|
+| [UiPath](#uipath) | RPA automation platform, Community plan | **Community Plan + monthly credits pool (exact number not shown in console)** | No | Monthly |
+
+### UiPath
+
+- **What**: RPA / automation platform, free Community plan.
+- **Free**: Community Plan with a monthly credits pool; verified 2026-12-07, console showed 100% remaining, resetting in 25 days, with no exact number displayed. Subscription expiry shown as Dec 7, 2027.
+- **Card**: No.
+- **How to claim**:
+  1. Register by email at [https://www.uipath.com/developers](https://www.uipath.com/developers).
+  2. Verify your email, create an organization, and check the Community Plan and credits in the console.
+- **Trap** (verified 2026-12-07): personal, educational, or non-commercial use only; monthly credits are shown as a percentage, not an exact number.
 
 ---
 
