@@ -8,7 +8,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-22272e.svg?style=flat-square" alt="License"></a>
   <img src="https://img.shields.io/badge/Verified-2026--12--07-brightgreen.svg?style=flat-square" alt="Verified">
-  <img src="https://img.shields.io/badge/Providers-17-blue.svg?style=flat-square" alt="Providers">
+  <img src="https://img.shields.io/badge/Providers-18-blue.svg?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Credit%20Card-Not%20Required-success.svg?style=flat-square" alt="No credit card">
 </p>
 
@@ -44,6 +44,7 @@
 - [配套区三：语音（转写与合成）](#配套区三语音转写与合成)
 - [配套区四：文档解析（不搜网页）](#配套区四文档解析不搜网页)
 - [配套区五：表格预测（不搜网页）](#配套区五表格预测不搜网页)
+- [配套区六：代码编辑与搜索（不搜网页）](#配套区六代码编辑与搜索不搜网页)
 - [本清单的规矩](#本清单的规矩)
 - [贡献](#贡献)
 
@@ -405,6 +406,26 @@
   1. 在 [https://priorlabs.ai/pricing](https://priorlabs.ai/pricing) 用邮箱注册 Free 档。
   2. 完成邮箱验证后进控制台创建 API key。
 - **坑**（2026-12-06 实测）：20,000,000 的前两周月额度到 2026-12-20，之后降为每月 5,000,000；我们实测用量为 0，key 页面默认 30 天有效。
+
+---
+
+## 配套区六：代码编辑与搜索（不搜网页）
+
+这一家不搜网页，是给编程智能体做快速改代码和搜代码库的模型 API。
+
+| 服务 | 是什么 | 薅多少 | 绑卡 | 刷新 |
+| :--- | :--- | :--- | :---: | :--- |
+| [Morph](#morph) | 代码编辑 / 代码搜索模型 API | **每月 200 次免费请求** | 否 | 每月 |
+
+### Morph
+
+- **是什么**：Fast Apply、WarpGrep、Compact 等代码编辑与代码搜索模型 API。
+- **薅多少**：每月 200 次免费请求。
+- **绑不绑卡**：不绑。
+- **怎么领**：
+  1. 在 [https://www.morphllm.com/pricing](https://www.morphllm.com/pricing) 用邮箱注册 Free 档。
+  2. 点邮箱验证链接激活后，在控制台创建 API key。
+- **坑**（2026-12-07 实测）：账号页显示 Free $0/seat/month、无付款方式；定价页原文 “200 req / free every month”。量小，只够轻量试用。
 
 ---
 
