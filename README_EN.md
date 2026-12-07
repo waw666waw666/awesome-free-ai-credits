@@ -8,7 +8,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-22272e.svg?style=flat-square" alt="License"></a>
   <img src="https://img.shields.io/badge/Verified-2026--12--07-brightgreen.svg?style=flat-square" alt="Verified">
-  <img src="https://img.shields.io/badge/Providers-20-blue.svg?style=flat-square" alt="Providers">
+  <img src="https://img.shields.io/badge/Providers-21-blue.svg?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Credit%20Card-Not%20Required-success.svg?style=flat-square" alt="No credit card">
 </p>
 
@@ -47,6 +47,7 @@ Most AI models and agents can't browse the web: ask one about today's news, the 
 - [Add-on zone 6: code editing and code search (not web search)](#add-on-zone-6-code-editing-and-code-search-not-web-search)
 - [Add-on zone 7: automation (not web search)](#add-on-zone-7-automation-not-web-search)
 - [Add-on zone 8: presentations (not web search)](#add-on-zone-8-presentations-not-web-search)
+- [Add-on zone 9: small-model API (not web search)](#add-on-zone-9-small-model-api-not-web-search)
 - [Rules of this list](#rules-of-this-list)
 - [Contributing](#contributing)
 
@@ -455,6 +456,26 @@ This one does not search the web. It is an AI presentation tool.
   1. Register by email at [https://prezi.com/pricing](https://prezi.com/pricing) and choose only the free Basic plan.
   2. Verify your email and check the AI credit balance in the dashboard.
 - **Trap** (verified 2026-12-07): free content is public, so keep private material out; do not start the 14-day paid trial.
+
+---
+
+## Add-on zone 9: small-model API (not web search)
+
+This one does not search the web. It is a task-specific small-model API.
+
+| Provider | What | Free | Card? | Renews |
+|---|---|---|---|---|
+| [ScaleDown](#scaledown) | Classify, extract, summarize, compress, tool calling | **1M signup tokens, all models free in December** | No | December promo |
+
+### ScaleDown
+
+- **What**: Task-specific small-model API with 5 models: Extract, Summarize, Classify, Compress, Tool Calling.
+- **Free**: 1,000,000 signup tokens verified 2026-12-07 (not the advertised 50M); all models free through December.
+- **Card**: No.
+- **How to claim**:
+  1. Register by email at [https://scaledown.ai/](https://scaledown.ai/).
+  2. Check the grant in Billing and create a key under API Keys.
+- **Trap** (verified 2026-12-07): Tokens available showed 0 and a newly created key did not appear in the list.
 
 ---
 
