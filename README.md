@@ -8,7 +8,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-22272e.svg?style=flat-square" alt="License"></a>
   <img src="https://img.shields.io/badge/Verified-2026--12--07-brightgreen.svg?style=flat-square" alt="Verified">
-  <img src="https://img.shields.io/badge/Providers-18-blue.svg?style=flat-square" alt="Providers">
+  <img src="https://img.shields.io/badge/Providers-19-blue.svg?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Credit%20Card-Not%20Required-success.svg?style=flat-square" alt="No credit card">
 </p>
 
@@ -45,6 +45,7 @@
 - [配套区四：文档解析（不搜网页）](#配套区四文档解析不搜网页)
 - [配套区五：表格预测（不搜网页）](#配套区五表格预测不搜网页)
 - [配套区六：代码编辑与搜索（不搜网页）](#配套区六代码编辑与搜索不搜网页)
+- [配套区七：自动化（不搜网页）](#配套区七自动化不搜网页)
 - [本清单的规矩](#本清单的规矩)
 - [贡献](#贡献)
 
@@ -426,6 +427,26 @@
   1. 在 [https://www.morphllm.com/pricing](https://www.morphllm.com/pricing) 用邮箱注册 Free 档。
   2. 点邮箱验证链接激活后，在控制台创建 API key。
 - **坑**（2026-12-07 实测）：账号页显示 Free $0/seat/month、无付款方式；定价页原文 “200 req / free every month”。量小，只够轻量试用。
+
+---
+
+## 配套区七：自动化（不搜网页）
+
+这一家不搜网页，是 RPA 自动化平台，能做自动点网页、处理表格的机器人流程。
+
+| 服务 | 是什么 | 薅多少 | 绑卡 | 刷新 |
+| :--- | :--- | :--- | :---: | :--- |
+| [UiPath](#uipath) | RPA 自动化平台 Community 版 | **Community Plan + 每月一池 credits（具体数字控制台未显示）** | 否 | 每月 |
+
+### UiPath
+
+- **是什么**：RPA / 自动化平台，Community 免费版。
+- **薅多少**：Community Plan，每月一池 credits；2026-12-07 实测控制台显示 100% remaining、25 天后重置，具体数字未显示。订阅到期日显示 Dec 7, 2027。
+- **绑不绑卡**：不绑。
+- **怎么领**：
+  1. 在 [https://www.uipath.com/developers](https://www.uipath.com/developers) 用邮箱注册。
+  2. 通过邮箱验证码后创建组织，进控制台看 Community Plan 与 credits。
+- **坑**（2026-12-07 实测）：只能个人、教育、非商业用途；每月 credits 只显示百分比，不显示具体数字。
 
 ---
 
