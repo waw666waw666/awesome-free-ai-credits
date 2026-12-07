@@ -8,7 +8,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-22272e.svg?style=flat-square" alt="License"></a>
   <img src="https://img.shields.io/badge/Verified-2026--12--07-brightgreen.svg?style=flat-square" alt="Verified">
-  <img src="https://img.shields.io/badge/Providers-17-blue.svg?style=flat-square" alt="Providers">
+  <img src="https://img.shields.io/badge/Providers-18-blue.svg?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Credit%20Card-Not%20Required-success.svg?style=flat-square" alt="No credit card">
 </p>
 
@@ -44,6 +44,7 @@ Most AI models and agents can't browse the web: ask one about today's news, the 
 - [Add-on zone 3: voice (transcription and synthesis)](#add-on-zone-3-voice-transcription-and-synthesis)
 - [Add-on zone 4: document parsing (not web search)](#add-on-zone-4-document-parsing-not-web-search)
 - [Add-on zone 5: tabular prediction (not web search)](#add-on-zone-5-tabular-prediction-not-web-search)
+- [Add-on zone 6: code editing and code search (not web search)](#add-on-zone-6-code-editing-and-code-search-not-web-search)
 - [Rules of this list](#rules-of-this-list)
 - [Contributing](#contributing)
 
@@ -392,6 +393,26 @@ This provider does not search the web. It runs classification and regression pre
   1. Sign up by email for the Free plan at [https://priorlabs.ai/pricing](https://priorlabs.ai/pricing).
   2. Verify the email, then create an API key in the console.
 - **Traps (tested 2026-12-06):** The 20,000,000-token first-two-weeks monthly budget runs until 2026-12-20, then drops to 5,000,000 per month. Our tested usage was 0, and the key page defaulted to a 30-day expiry.
+
+---
+
+## Add-on zone 6: code editing and code search (not web search)
+
+This provider does not search the web. It offers model APIs for fast code edits and codebase search for coding agents.
+
+| Provider | What | Free | Card? | Renews |
+|---|---|---|---|---|
+| [Morph](#morph) | Code editing / code search model API | **200 free requests per month** | No | Monthly |
+
+### Morph
+
+- **What:** Fast Apply, WarpGrep, Compact and other code-editing and code-search model APIs.
+- **Free:** 200 free requests per month.
+- **Card:** Not required.
+- **How to claim:**
+  1. Sign up by email for the Free plan at [https://www.morphllm.com/pricing](https://www.morphllm.com/pricing).
+  2. Open the email verification link, then create an API key in the console.
+- **Traps (tested 2026-12-07):** The account page shows Free $0/seat/month with no payment method on file; the pricing page says "200 req / free every month". Small allowance, light trial use only.
 
 ---
 
