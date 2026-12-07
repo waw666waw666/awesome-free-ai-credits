@@ -8,7 +8,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-22272e.svg?style=flat-square" alt="License"></a>
   <img src="https://img.shields.io/badge/Verified-2026--12--07-brightgreen.svg?style=flat-square" alt="Verified">
-  <img src="https://img.shields.io/badge/Providers-19-blue.svg?style=flat-square" alt="Providers">
+  <img src="https://img.shields.io/badge/Providers-20-blue.svg?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Credit%20Card-Not%20Required-success.svg?style=flat-square" alt="No credit card">
 </p>
 
@@ -46,6 +46,7 @@
 - [配套区五：表格预测（不搜网页）](#配套区五表格预测不搜网页)
 - [配套区六：代码编辑与搜索（不搜网页）](#配套区六代码编辑与搜索不搜网页)
 - [配套区七：自动化（不搜网页）](#配套区七自动化不搜网页)
+- [配套区八：演示文稿（不搜网页）](#配套区八演示文稿不搜网页)
 - [本清单的规矩](#本清单的规矩)
 - [贡献](#贡献)
 
@@ -447,6 +448,26 @@
   1. 在 [https://www.uipath.com/developers](https://www.uipath.com/developers) 用邮箱注册。
   2. 通过邮箱验证码后创建组织，进控制台看 Community Plan 与 credits。
 - **坑**（2026-12-07 实测）：只能个人、教育、非商业用途；每月 credits 只显示百分比，不显示具体数字。
+
+---
+
+## 配套区八：演示文稿（不搜网页）
+
+这一家不搜网页，是 AI 演示文稿工具。
+
+| 服务 | 是什么 | 薅多少 | 绑卡 | 刷新 |
+| :--- | :--- | :--- | :---: | :--- |
+| [Prezi](#prezi) | AI 演示文稿工具 Basic 版 | **500 AI credits** | 否 | 一次性 |
+
+### Prezi
+
+- **是什么**：AI 演示文稿工具，Basic 免费版。
+- **薅多少**：500 AI credits，2026-12-07 实测到账，仪表盘显示“500 积分”。
+- **绑不绑卡**：不绑。
+- **怎么领**：
+  1. 在 [https://prezi.com/pricing](https://prezi.com/pricing) 用邮箱注册，只选免费 Basic。
+  2. 完成邮箱验证码后进仪表盘看 AI 积分余额。
+- **坑**（2026-12-07 实测）：免费内容全部公开，别放隐私；别点 14 天付费试用。
 
 ---
 
