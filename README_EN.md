@@ -8,7 +8,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-22272e.svg?style=flat-square" alt="License"></a>
   <img src="https://img.shields.io/badge/Verified-2026--12--07-brightgreen.svg?style=flat-square" alt="Verified">
-  <img src="https://img.shields.io/badge/Providers-19-blue.svg?style=flat-square" alt="Providers">
+  <img src="https://img.shields.io/badge/Providers-20-blue.svg?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Credit%20Card-Not%20Required-success.svg?style=flat-square" alt="No credit card">
 </p>
 
@@ -46,6 +46,7 @@ Most AI models and agents can't browse the web: ask one about today's news, the 
 - [Add-on zone 5: tabular prediction (not web search)](#add-on-zone-5-tabular-prediction-not-web-search)
 - [Add-on zone 6: code editing and code search (not web search)](#add-on-zone-6-code-editing-and-code-search-not-web-search)
 - [Add-on zone 7: automation (not web search)](#add-on-zone-7-automation-not-web-search)
+- [Add-on zone 8: presentations (not web search)](#add-on-zone-8-presentations-not-web-search)
 - [Rules of this list](#rules-of-this-list)
 - [Contributing](#contributing)
 
@@ -434,6 +435,26 @@ This one does not search the web. It is an RPA automation platform for building 
   1. Register by email at [https://www.uipath.com/developers](https://www.uipath.com/developers).
   2. Verify your email, create an organization, and check the Community Plan and credits in the console.
 - **Trap** (verified 2026-12-07): personal, educational, or non-commercial use only; monthly credits are shown as a percentage, not an exact number.
+
+---
+
+## Add-on zone 8: presentations (not web search)
+
+This one does not search the web. It is an AI presentation tool.
+
+| Provider | What | Free | Card? | Renews |
+|---|---|---|---|---|
+| [Prezi](#prezi) | AI presentation tool, Basic plan | **500 AI credits** | No | One-time |
+
+### Prezi
+
+- **What**: AI presentation tool, free Basic plan.
+- **Free**: 500 AI credits, verified 2026-12-07 in the dashboard.
+- **Card**: No.
+- **How to claim**:
+  1. Register by email at [https://prezi.com/pricing](https://prezi.com/pricing) and choose only the free Basic plan.
+  2. Verify your email and check the AI credit balance in the dashboard.
+- **Trap** (verified 2026-12-07): free content is public, so keep private material out; do not start the 14-day paid trial.
 
 ---
 
