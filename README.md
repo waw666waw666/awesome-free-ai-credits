@@ -8,7 +8,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-22272e.svg?style=flat-square" alt="License"></a>
   <img src="https://img.shields.io/badge/Verified-2026--12--07-brightgreen.svg?style=flat-square" alt="Verified">
-  <img src="https://img.shields.io/badge/Providers-20-blue.svg?style=flat-square" alt="Providers">
+  <img src="https://img.shields.io/badge/Providers-21-blue.svg?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Credit%20Card-Not%20Required-success.svg?style=flat-square" alt="No credit card">
 </p>
 
@@ -47,6 +47,7 @@
 - [配套区六：代码编辑与搜索（不搜网页）](#配套区六代码编辑与搜索不搜网页)
 - [配套区七：自动化（不搜网页）](#配套区七自动化不搜网页)
 - [配套区八：演示文稿（不搜网页）](#配套区八演示文稿不搜网页)
+- [配套区九：小模型 API（不搜网页）](#配套区九小模型-api不搜网页)
 - [本清单的规矩](#本清单的规矩)
 - [贡献](#贡献)
 
@@ -468,6 +469,26 @@
   1. 在 [https://prezi.com/pricing](https://prezi.com/pricing) 用邮箱注册，只选免费 Basic。
   2. 完成邮箱验证码后进仪表盘看 AI 积分余额。
 - **坑**（2026-12-07 实测）：免费内容全部公开，别放隐私；别点 14 天付费试用。
+
+---
+
+## 配套区九：小模型 API（不搜网页）
+
+这一家不搜网页，是任务型小模型 API。
+
+| 服务 | 是什么 | 薅多少 | 绑卡 | 刷新 |
+| :--- | :--- | :--- | :---: | :--- |
+| [ScaleDown](#scaledown) | 分类、抽取、摘要、压缩、工具调用 | **注册 100 万 token，12 月 5 模型免费** | 否 | 12 月活动 |
+
+### ScaleDown
+
+- **是什么**：任务型小模型 API，5 个模型：Extract、Summarize、Classify、Compress、Tool Calling。
+- **薅多少**：注册赠送 1,000,000 free tokens（2026-12-07 账号页实测，不是宣传的 5000 万）；12 月全模型免费。
+- **绑不绑卡**：不绑。
+- **怎么领**：
+  1. 在 [https://scaledown.ai/](https://scaledown.ai/) 用邮箱注册。
+  2. 进控制台 Billing 看赠送记录，在 API Keys 建 key。
+- **坑**（2026-12-07 实测）：账号页 Tokens available 显示 0，新建 key 列表未同步显示。
 
 ---
 
