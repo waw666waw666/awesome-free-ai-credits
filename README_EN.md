@@ -8,7 +8,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-22272e.svg?style=flat-square" alt="License"></a>
   <img src="https://img.shields.io/badge/Verified-2026--12--07-brightgreen.svg?style=flat-square" alt="Verified">
-  <img src="https://img.shields.io/badge/Providers-21-blue.svg?style=flat-square" alt="Providers">
+  <img src="https://img.shields.io/badge/Providers-22-blue.svg?style=flat-square" alt="Providers">
   <img src="https://img.shields.io/badge/Credit%20Card-Not%20Required-success.svg?style=flat-square" alt="No credit card">
 </p>
 
@@ -490,3 +490,5 @@ This one does not search the web. It is a task-specific small-model API.
 PRs adding new search-class freebies or correcting dead offers are welcome. One inclusion rule: **personally registered and verified in the console**. Use the fixed format: what it is / how much (with approx. call counts) / card required? / claim steps / traps / verification date. No rumors, no copied lists.
 
 Last verified: 2026-12-06.
+
+- [Gnani](https://www.gnani.ai/text-to-speech) — 5,000 free credits on signup (₹5,000 value), no card; STT/TTS/LLM API. Verified 2026-12-08.
