@@ -48,7 +48,6 @@ Most AI models and agents can't browse the web: ask one about today's news, the 
 - [Add-on zone 7: automation (not web search)](#add-on-zone-7-automation-not-web-search)
 - [Add-on zone 8: presentations (not web search)](#add-on-zone-8-presentations-not-web-search)
 - [Add-on zone 9: small-model API (not web search)](#add-on-zone-9-small-model-api-not-web-search)
-- [Add-on zone 10: free GPU compute (not web search)](#add-on-zone-10-free-gpu-compute-not-web-search)
 - [Rules of this list](#rules-of-this-list)
 - [Contributing](#contributing)
 
@@ -477,26 +476,6 @@ This one does not search the web. It is a task-specific small-model API.
   1. Register by email at [https://scaledown.ai/](https://scaledown.ai/).
   2. Check the grant in Billing and create a key under API Keys.
 - **Trap** (verified 2026-12-07): Tokens available showed 0 and a newly created key did not appear in the list.
-
----
-
-## Add-on zone 10: free GPU compute (not web search)
-
-This one does not search the web. It is free GPU / TPU compute.
-
-| Provider | What | Free | Card? | Renews |
-|---|---|---|---|---|
-| [Kaggle](#kaggle) | Free GPU / TPU compute | **30 GPU hrs/week + 20 TPU hrs/week** | No | Weekly |
-
-### Kaggle
-
-- **What**: Free GPU / TPU compute — NVIDIA Tesla P100 GPU 30 hours/week, TPU v2/v3 20 hours/week, single session max 9 hours.
-- **Free**: 30 GPU hrs/week + 20 TPU hrs/week, permanent free tier, resets weekly; verified 2026-12-11 on the account Settings page, Quotas showed "Kaggle GPU 00:00 / 30 hrs" and "Kaggle TPU 00:00 / 20 hrs".
-- **Card**: No.
-- **How to claim**:
-  1. Register by email at [https://www.kaggle.com/](https://www.kaggle.com/).
-  2. Check the weekly GPU / TPU quotas under Quotas on the account Settings page.
-- **Trap** (verified 2026-12-11): Phone verification is optional, skip it; a single session caps at 9 hours and disconnects after that.
 
 ---
 
